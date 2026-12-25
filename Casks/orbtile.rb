@@ -1,6 +1,6 @@
 cask "orbtile" do
-  version "1.3.2"
-  sha256 "e42d85da8716869b3c94d9287303915a7452711ec582ce7872b1764d46854cfb"
+  version "1.4.0"
+  sha256 "bb9e33f6dfdf659d65edc338a6c3241ea40ed518cb90cc11960150c2e8675126"
 
   url "https://orbtile.com/download/Orbtile-#{version}.dmg"
   name "Orbtile"
